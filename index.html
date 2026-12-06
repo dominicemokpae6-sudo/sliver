@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Silver Wears | Outfits, sneakers and caps from Agbor to the world</title>
+<meta name="description" content="Silver Wears is a Nigerian fashion store in Agbor, Delta State. Complete outfits, sneakers and caps delivered across Nigeria, Spain, USA and Cameroon.">
+<meta name="theme-color" content="#f2f2f0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='black'/><text x='50' y='72' font-size='64' text-anchor='middle' fill='white' font-family='Impact'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#top" class="logo" aria-label="Silver Wears home">SILVER<br class="m-only">WEARS</a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#shop">Shop</a>
+    <a href="#look">Lookbook</a>
+    <a href="#story">Story</a>
+    <a href="#delivery">Delivery</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="cart-btn" id="openCart" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="#shop">Shop</a>
+  <a href="#look">Lookbook</a>
+  <a href="#story">Story</a>
+  <a href="#delivery">Delivery</a>
+  <a href="#visit">Visit the store</a>
+  <p>Tete by Lagos Asaba Road, Agbor, Delta State</p>
+</div>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <h1 class="hero-word" aria-label="Silver Wears">SILVER</h1>
+    <div class="hero-panels">
+      <figure class="panel p1"><img data-kind="figure" data-ph="Outfit" src="images/look-cortiez.jpg" alt="Complete Silver Wears outfit laid out"></figure>
+      <figure class="panel p2"><img data-kind="figure" data-ph="Look" src="images/look-brown.jpg" alt="Silver Wears styled look"></figure>
+      <figure class="panel p3"><img data-kind="sneaker" data-ph="Kicks" src="images/look-red.jpg" alt="Silver Wears sneakers and cap"></figure>
+    </div>
+    <div class="hero-copy">
+      <p class="hero-line">Dressed for the room you walk into next.</p>
+      <p class="hero-sub">Complete outfits, sneakers and caps, picked and packed in Agbor. Sent to Lagos, Spain, USA and Cameroon.</p>
+      <a href="#shop" class="btn btn-light">Shop the collection</a>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Complete outfits</span><span>Sneakers</span><span>Caps</span><span>Chains and belts</span><span>Delivered worldwide</span>
+      <span>Complete outfits</span><span>Sneakers</span><span>Caps</span><span>Chains and belts</span><span>Delivered worldwide</span>
+    </div>
+  </div>
+
+  <!-- SHOP -->
+  <section class="shop wrap" id="shop">
+    <div class="shop-head">
+      <h2>A curated selection of outfits made to be worn out.</h2>
+      <div class="tabs" id="tabs" role="tablist">
+        <button class="on" data-cat="all" role="tab">All<sup id="n-all"></sup></button>
+        <button data-cat="outfits" role="tab">Outfits<sup id="n-outfits"></sup></button>
+        <button data-cat="sneakers" role="tab">Sneakers<sup id="n-sneakers"></sup></button>
+        <button data-cat="caps" role="tab">Caps<sup id="n-caps"></sup></button>
+        <button data-cat="accessories" role="tab">Accessories<sup id="n-accessories"></sup></button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- LOOKBOOK -->
+  <section class="look" id="look">
+    <div class="wrap look-head"><h2>The Lookbook</h2><p>Sets, tees and layers styled the way our customers wear them. Swipe through.</p></div>
+    <div class="look-track">
+      <figure><img src="images/look-cortiez.jpg" alt="Black zip hoodie and wide sweatpants set" loading="lazy"><figcaption>Black hoodie sets</figcaption></figure>
+      <figure><img src="images/look-haven.jpg" alt="Grey embroidered sweatsuit against brick wall" loading="lazy"><figcaption>Grey fleece sets</figcaption></figure>
+      <figure><img src="images/look-red.jpg" alt="Cream graphic tee with chain and red sneakers" loading="lazy"><figcaption>Graphic tees and chains</figcaption></figure>
+      <figure><img src="images/look-pink.jpg" alt="White graphic tees with distressed cargo trousers and pink shoes" loading="lazy"><figcaption>Distressed cargos</figcaption></figure>
+      <figure><img src="images/look-brown.jpg" alt="Brown hoodie with cream wide leg trousers" loading="lazy"><figcaption>Earth tone layers</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- NEXT DROP -->
+  <section class="drop">
+    <div class="drop-img"><img src="images/drop.jpg" alt="Empty clothing rail with the words coming soon" loading="lazy"></div>
+    <div class="drop-text wrap">
+      <h2>The rail is empty for now.</h2>
+      <p>New pieces land soon. Message us on WhatsApp and we will tell you first, before it goes on TikTok.</p>
+      <a class="btn btn-dark" id="waDrop" href="#" target="_blank" rel="noopener">Get the drop alert</a>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div class="story-img"><img data-kind="store" data-ph="Store" src="images/look-tee.jpg" alt="Inside the Silver Wears store in Agbor"></div>
+    <div class="story-text wrap">
+      <h2>Built in Agbor. Worn in every country on the map.</h2>
+      <p>Silver Wears started with one rack and a phone. Today customers in Nigeria, Spain, the USA and Cameroon send us photos of their packages the day they arrive.</p>
+      <dl class="facts">
+        <div><dt>Matched sets</dt><dd>Every outfit comes complete: top, trousers, shoes and the small details.</dd></div>
+        <div><dt>Packed by hand</dt><dd>Each order is checked and packed in the store before it ships.</dd></div>
+        <div><dt>Proof of delivery</dt><dd>We post customer receipts and unboxings on TikTok.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- DELIVERY -->
+  <section class="delivery wrap" id="delivery">
+    <h2>We ship where you are.</h2>
+    <ul class="countries">
+      <li><b>Nigeria</b><span>Delta State from ₦2,500. Other states from ₦4,500.</span></li>
+      <li><b>Spain</b><span>Shipping confirmed on WhatsApp after payment.</span></li>
+      <li><b>USA</b><span>Shipping confirmed on WhatsApp after payment.</span></li>
+      <li><b>Cameroon</b><span>Shipping confirmed on WhatsApp after payment.</span></li>
+    </ul>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit">
+    <div class="wrap visit-in">
+      <h2>Come try it on.</h2>
+      <address>
+        Tete by Lagos Asaba Road,<br>Agbor, Delta State, Nigeria
+      </address>
+      <div class="visit-btns">
+        <a class="btn btn-light" id="waLink" href="#" target="_blank" rel="noopener">Order on WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+2347031326953">Call 0703 132 6953</a>
+        <a class="btn btn-ghost" href="https://www.tiktok.com/@diamon.g5" target="_blank" rel="noopener">TikTok @diamon.g5</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="logo">SILVER WEARS</span>
+  <span>© <span id="yr"></span> Silver Wears. Payments by Paystack.</span>
+</footer>
+
+<!-- PRODUCT SHEET -->
+<div class="overlay" id="overlay"></div>
+<aside class="sheet" id="sheet" aria-hidden="true" aria-label="Product details">
+  <button class="close" data-close aria-label="Close">Close</button>
+  <div class="sheet-body" id="sheetBody"></div>
+</aside>
+
+<!-- CART DRAWER -->
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Cart">
+  <div class="drawer-head"><h3>Your cart</h3><button class="close" data-close aria-label="Close cart">Close</button></div>
+  <div class="drawer-items" id="cartItems"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<!-- CHECKOUT -->
+<aside class="checkout" id="checkout" aria-hidden="true" aria-label="Checkout">
+  <div class="drawer-head"><h3>Checkout</h3><button class="close" data-close aria-label="Close checkout">Close</button></div>
+  <form id="coForm" novalidate>
+    <label>Full name<input name="name" required autocomplete="name"></label>
+    <label>Email<input name="email" type="email" required autocomplete="email" inputmode="email"></label>
+    <label>Phone (WhatsApp)<input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="0703 000 0000"></label>
+    <label>Delivery region
+      <select name="region" id="region" required>
+        <option value="delta">Delta State, Nigeria</option>
+        <option value="ng">Other Nigerian state</option>
+        <option value="intl">Spain, USA, Cameroon or elsewhere</option>
+      </select>
+    </label>
+    <label>Delivery address<textarea name="address" rows="3" required autocomplete="street-address"></textarea></label>
+    <div class="sum" id="sum"></div>
+    <p class="err" id="coErr" role="alert"></p>
+    <button class="btn btn-dark" type="submit" id="payBtn">Pay with Paystack</button>
+    <p class="fine">Pay by card, bank transfer or USSD. Your payment is handled securely by Paystack.</p>
+  </form>
+</aside>
+
+<!-- DONE -->
+<div class="done" id="done" aria-hidden="true">
+  <div class="done-card">
+    <h3>Order received.</h3>
+    <p id="doneMsg"></p>
+    <a class="btn btn-dark" id="doneWa" href="#" target="_blank" rel="noopener">Send order details on WhatsApp</a>
+    <button class="btn btn-ghost-dark" id="doneClose">Keep shopping</button>
+  </div>
+</div>
+
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
